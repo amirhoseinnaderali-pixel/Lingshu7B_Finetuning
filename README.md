@@ -1,4 +1,6 @@
-# 🩻 RadVision-7B: Intelligent Radiology Report Generation
+# Lingshu-7B for radiology report generation
+
+This research project explores report generation on IU X-Ray. Qualitative examples alone cannot establish clinical accuracy.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
@@ -124,8 +126,8 @@ The project includes a **Medical Dashboard** for qualitative evaluation:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/amirhoseinnaderali-pixel/RadVision-7B.git
-cd RadVision-7B
+git clone https://github.com/amirhoseinnaderali-pixel/Lingshu7B_Finetuning.git
+cd Lingshu7B_Finetuning
 ```
 
 ### 2. Install dependencies
